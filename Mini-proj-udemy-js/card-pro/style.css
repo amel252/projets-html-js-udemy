@@ -1,0 +1,125 @@
+/* Reset and base styles */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    /* line-height: 1.6; */
+    /* color: #333; */
+}
+/* stylisation partie card  */
+.card {
+    width: 400px;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    text-align: center;
+    /* border: 2px none black; */
+}
+/* Image Section */
+.card-image {
+    background-color: #f0f0f0;
+    padding: 30px;
+}
+.image-placeholder {
+    width: 100px;
+    height: 100px;
+    background-color: #e0e0e0;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+    border: 2px dashed #ccc;
+}
+.image-placeholder img {
+    width: 80%;
+    height: 80%;
+    border-radius: 50%;
+}
+/*  content section  */
+.carte-content {
+    /* text-align: start; */
+    margin: 20px;
+}
+.carte-content h2 {
+    margin: 0;
+    font-size: 18px;
+    color: #333;
+}
+.carte-content h3 {
+    margin: 5px 0 15px;
+    font-size: 18px;
+    color: #777;
+}
+.carte-content p {
+    font-size: 14px;
+    color: #141414;
+    margin-bottom: 20px;
+}
+/* stats section */
+.stats {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+.stats div {
+    text-align: center;
+}
+.stats h4 {
+    margin: 0;
+    font-size: 18px;
+    color: #333;
+}
+.stats p {
+    margin: 5px 0 0;
+    font-size: 12px;
+    color: #777;
+}
+/* social media section  */
+.social-médias {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+.social-médias a svg {
+    color: black;
+    width: 20px;
+    height: 80px;
+}
+.social-médias a svg:hover {
+    color: rgb(100, 151, 210);
+}
+.btn {
+    display: block;
+    width: 90%;
+    padding: 10px;
+    background: rgb(23, 96, 192);
+    color: white;
+    border: none;
+    font-size: 16px;
+    border-radius: 5px;
+    /* align-items: center; */
+    margin: 0 auto 20px;
+    cursor: pointer;
+}
+.btn:hover {
+    background-color: rgb(118, 118, 215);
+}
+@media (max-width: 800px) {
+    .card-image {
+        flex-direction: row;
+        width: 20px;
+        /* height: 100%; */
+    }
+}

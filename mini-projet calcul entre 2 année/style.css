@@ -1,0 +1,29 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    margin: 5px;
+    padding: 4px;
+}
+h1{
+    text-align: center;
+}
+input{
+
+    position: absolute;
+    left: 240px;
+    font-family: sans-serif;
+    font-size: 12px;
+    width: 160px;
+}
+label{
+    left: 4px;
+    font-family: sans-serif;
+    font-size: 12px;
+}
+input[type=button]{
+    position: absolute;
+    top: 130px;
+    left: 10px;
+    font-size: 12px;
+    margin: 50px;
+}

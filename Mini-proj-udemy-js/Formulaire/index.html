@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>formulaire</title>
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <div class="container">
+            <div class="section-1">
+                <h2>Welcome Back</h2>
+                <p>Enter your credentials to access your account</p>
+                <form action="#" method="GET">
+                    <label for="email">Email adress</label>
+                    <input
+                        type="mail"
+                        name="email"
+                        id="email"
+                        placeholder="name@company.com"
+                        required
+                    />
+
+                    <label for="password">Password</label>
+
+                    <input
+                        type="password"
+                        name="password"
+                        id="password"
+                        required
+                        placeholder="••••••••"
+                    />
+
+                    <div class="options">
+                        <label>
+                            <input type="checkbox" name="remember" />Remember me
+                        </label>
+                        <a href="#"> Forgot password?</a>
+                    </div>
+
+                    <button type="submit" value="Sign in" class="btn-primary">
+                        Sign in
+                    </button>
+                    <div class="divider">
+                        <span>or continue with</span>
+                    </div>
+                    <button type="button" class="btn-google">
+                        <img src="Google__G__logo.svg.png" alt="Google Logo" />
+                        Google
+                    </button>
+                </form>
+                <p class="signup">
+                    Don't have an account?
+                    <a href="#">Sign up</a>
+                </p>
+            </div>
+        </div>
+    </body>
+</html>

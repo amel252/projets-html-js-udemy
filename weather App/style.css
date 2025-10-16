@@ -1,0 +1,93 @@
+body {
+    margin: 0;
+    font-family: "montserrat", sans-serif;
+    background: #f7f7f7;
+}
+
+.container {
+    background: #fff;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+    margin: 0 auto;
+    margin-top: 50px;
+    padding: 20px;
+    text-align: center;
+    max-width: 600px;
+    /*se postionne au milieu  */
+    border-radius: 5px;
+    /* align-items: center; */
+}
+form {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+}
+/* pour styliser l'input qui n'ont pas de class et id , à l'aide de leur type  */
+form input[type="text"] {
+    padding: 10px;
+    border: none;
+    outline: none;
+    /* quand j'appuie pour remplir n'aurais pas de cadrage  */
+    font-size: 18px;
+    width: 60%;
+}
+form input[type="submit"] {
+    background: #007bff;
+    color: #fff;
+    border: none;
+    font-size: 18px;
+    padding: 10px 20px;
+    /* 10 haut/bas 20px à droite et a gauche  */
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+form input[type="submit"]:hover {
+    background: #0062cc;
+}
+/* #weather-data {
+} */
+.icon img {
+    width: 100px;
+    height: 100px;
+    margin: 10px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center center;
+}
+.temperature {
+    font-size: 40px;
+    font-weight: bold;
+    margin: 20px 0;
+}
+.description {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+.details {
+    display: flex;
+    flex-wrap: wrap;
+    /* automatiquely ca devient responsive */
+    justify-content: center;
+    align-items: center;
+}
+.details > div {
+    /* pour selectionner tout les div dans notre class */
+    padding: 20px;
+    background-color: #f1f1f1;
+    margin: 10px;
+    flex: 1;
+    /* Pour mettre les 3 elements a coté  */
+    border-radius: 5px;
+    text-align: center;
+    min-height: 45px;
+}
+@media (max-width: 720px) {
+    form {
+        flex-direction: column;
+    }
+    form input[type="text"] {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+}
